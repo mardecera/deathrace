@@ -1,0 +1,9 @@
+[package]
+name = "engine2d"
+version.workspace = true
+edition = "2024"
+
+[dependencies]
+miniquad = "=0.4.11"
+png = "0.18"
+rodio = { version = "0.20", default-features = false, features = ["wav"] }

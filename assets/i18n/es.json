@@ -1,0 +1,18 @@
+{
+  "start":"Correr", "records":"Récords", "settings":"Ajustes", "quit":"Salir",
+  "language":"Idioma", "music":"Música", "effects":"Efectos", "screen":"Pantalla",
+  "full":"Completa", "window":"Ventana", "back":"Volver", "resume":"Continuar",
+  "retry":"Reiniciar partida", "home":"Menú principal", "next":"Siguiente etapa",
+  "pause":"En pausa", "finish":"Meta", "empty":"Sin combustible", "win":"¡Victoria!",
+  "stage":"Etapa", "fuel":"Gasolina", "score":"Puntos", "combo":"Cadena", "best":"Récord",
+  "distance":"Distancia", "speed":"Velocidad", "ready":"Prepárate", "go":"¡Ya!",
+  "coast":"Costa", "canyon":"Cañón", "factory":"Distrito industrial", "summit":"Sierra nocturna",
+  "select":"Flechas: elegir   Enter: aceptar", "drive":"Flechas o WASD: conducir   Esc: pausa",
+  "adjust":"Izq/der: cambiar   Esc: volver", "none":"Aún no hay marcas", "exit":"Esc: volver",
+  "save_error":"No se pudo guardar el perfil", "load_error":"No se pudo leer el perfil",
+  "grid":"Salida", "remaining":"A meta",
+  "hint_canyon":"Los puentes estrechan la calzada",
+  "hint_factory":"Los camiones mantienen su carril",
+  "hint_summit":"Anticipa las curvas con el mapa",
+  "refuel":"+ Gasolina", "crash":"Choque", "pass":"¡Rebase!", "hint":"Recoge bidones y evita los choques"
+}

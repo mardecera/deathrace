@@ -1,0 +1,18 @@
+{
+  "start":"Race", "records":"Records", "settings":"Settings", "quit":"Quit",
+  "language":"Language", "music":"Music", "effects":"Effects", "screen":"Display",
+  "full":"Fullscreen", "window":"Windowed", "back":"Back", "resume":"Resume",
+  "retry":"Restart run", "home":"Main menu", "next":"Next stage",
+  "pause":"Paused", "finish":"Finish", "empty":"Out of fuel", "win":"Victory!",
+  "stage":"Stage", "fuel":"Fuel", "score":"Score", "combo":"Streak", "best":"Best",
+  "distance":"Distance", "speed":"Speed", "ready":"Get ready", "go":"Go!",
+  "coast":"Coast", "canyon":"Canyon", "factory":"Industrial district", "summit":"Midnight pass",
+  "select":"Arrows: select   Enter: confirm", "drive":"Arrows or WASD: drive   Esc: pause",
+  "adjust":"Left/right: adjust   Esc: back", "none":"No records yet", "exit":"Esc: back",
+  "save_error":"Could not save profile", "load_error":"Could not load profile",
+  "grid":"Start", "remaining":"To finish",
+  "hint_canyon":"The road narrows on bridges",
+  "hint_factory":"Trucks stay in their lane",
+  "hint_summit":"Look ahead for curves on the map",
+  "refuel":"+ Fuel", "crash":"Crash", "pass":"Overtake", "hint":"Collect fuel cans and avoid crashes"
+}
